@@ -24,10 +24,10 @@
   "homepage": "https://github.com/byu-oit/github-action-create-ecr-repo-if-missing#readme",
   "dependencies": {
     "@actions/core": "^1.9.1",
-    "aws-sdk": "^2.814.0"
+    "aws-sdk": "^2.1693.0"
   },
   "devDependencies": {
     "@zeit/ncc": "^0.22.1",
-    "standard": "^14.3.4"
+    "standard": "^17.1.2"
   }
 }
